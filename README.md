@@ -1,4 +1,4 @@
-# writeups
+
 Análises e relatórios técnicos de segurança
 # Hardening de PostgreSQL em Linux: desativando a escuta TCP desnecessária
 
