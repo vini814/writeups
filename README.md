@@ -43,6 +43,7 @@ Portanto, o achado não é uma falha de exposição remota, e sim uma oportunida
 3. Instalar um serviço não o ajusta ao uso de cada ambiente: isso depende de uma revisão de configuração.
 
 **Prevenção:** após instalar um serviço, revisar em quais endereços e portas ele escuta (`ss -ltnp`) e desativar o que não for usado.
+
 ## 4. Risco
 
 O risco é baixo. Alguém que já tivesse acesso à máquina poderia tentar se conectar ao banco via TCP local. A mudança fecha esse caminho, mas o socket local continua disponível e depende das regras de autenticação (`pg_hba.conf`) e de permissões.
