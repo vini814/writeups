@@ -12,7 +12,7 @@ Em um laboratório do TryHackMe, um inventário local com Nmap mostrou o Postgre
 nmap -sV 127.0.0.1
 ```
 
-![Versão do Nmap e início da varredura](<figura 1 inicio do inventário nmap.png>)
+![Versão do Nmap e início da varredura](figura%201%20inicio%20do%20invent%C3%A1rio%20nmap.png)
 
 *Figura 1: início do inventário com Nmap 7.94SVN.*
 
