@@ -12,7 +12,7 @@ Em um laboratório do TryHackMe, um inventário local com Nmap mostrou o Postgre
 nmap -sV 127.0.0.1
 ```
 
-![Versão do Nmap e início da varredura](images/01-inicio-nmap.png)
+![Versão do Nmap e início da varredura](<figura 1 inicio do inventário nmap.png>)
 
 *Figura 1: início do inventário com Nmap 7.94SVN.*
 
@@ -28,7 +28,7 @@ A varredura encontrou sete portas TCP abertas no loopback:
 | 7778 | nginx 1.29.5 |
 | 8443 | HTTPS alternativo |
 
-![Resultado do inventário de portas](images/02-portas-abertas.png)
+ ![Resultado do inventário de portas](<figura 2 serviços identificados.png>)
 
 *Figura 2: serviços identificados. O Nmap estimou o PostgreSQL como "9.6.0 or later"; o caminho de configuração indica a versão 16.*
 
@@ -62,7 +62,7 @@ por:
 listen_addresses = ''
 ```
 
-![Arquivo de configuração antes da alteração](images/03-postgresql-conf.png)
+ ![Arquivo de configuração antes da alteração](<figura 3 arquivo antes da configuração.png>)
 
 *Figura 3: arquivo de configuração antes da alteração.*
 
@@ -82,7 +82,7 @@ nmap -p 5432 127.0.0.1
 
 Resultado: `5432/tcp closed postgresql`.
 
-![Porta 5432 fechada após o reinício](images/04-verificacao.png)
+ ![Porta 5432 fechada após o reinício](<figura 4 porta fechada após o reinício.png>)
 
 *Figura 4: porta fechada após o reinício. No print, o comando tem um erro de digitação (`- sV`), então a detecção de versão não foi aplicada, mas a porta 5432 foi verificada.*
 
